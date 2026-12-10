@@ -246,20 +246,17 @@ padding-bottom:32px; border-bottom:1px solid var(--on-ink-line);
 @media (prefers-reduced-motion: reduce){
 .reveal{ opacity:1; transform:none; transition:none; }
 }
-</style>
+.research-entry{padding:18px 0;border-bottom:1px solid currentColor;margin-bottom:16px}.research-entry h4{font:600 20px Georgia,serif;margin:4px 0}.research-entry p{margin:6px 0 12px}#work{opacity:1;transform:none}.stock-reports{list-style:none;padding:0;margin:.7rem 0}.stock-reports li{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.5rem 1.5rem;border-top:1px solid currentColor;padding:1rem 0}.stock-reports small{display:block;opacity:.8}.stock-reports a{color:inherit}.stock-name{font-weight:700}.report-actions{display:flex;flex-wrap:wrap;gap:.8rem}.report-actions a{text-decoration:underline;text-underline-offset:3px}#project-research{scroll-margin-top:5rem}#project-research{border:1px solid #c4c7b9;border-radius:6px;background:#fafaf5;padding:0;overflow:hidden}.reports-head{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:23px 24px;background:#192923;color:#f6f0e4;border-top:3px solid #ae905d}.reports-head h3.work-project-title{font:400 34px/1.05 Georgia,serif;color:inherit;margin:0}.reports-head p{font-size:13px;color:#d1dacb;margin:8px 0 0}.reports-head time,.stock-code{font:600 11px/1.5 ui-monospace,monospace;letter-spacing:.035em}.reports-head time{color:#dedaca;white-space:nowrap}#project-research .stock-reports{margin:0;color:#243427}#project-research .stock-reports li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;padding:16px 20px;border:0;border-bottom:1px solid #d5d7cc}#project-research .stock-reports li:last-child{border:0}.instrument{display:flex;align-items:center;gap:12px;min-width:0}.stock-code{min-width:81px;color:#647064}.stock-name{font:600 17px/1.25 Georgia,serif;text-decoration:none}.stock-reports li:hover{background:#f0f2e9}.report-actions{align-items:center;gap:7px}.report-actions a{font:600 12px/1.5 system-ui,sans-serif;text-decoration:none;border:1px solid #bfc6b8;border-radius:3px;padding:6px 8px}.report-actions a:first-child{color:white;background:#2d493a;border-color:#2d493a}.report-actions a:hover{text-decoration:underline}.stock-reports small{font-size:12px;margin-top:3px}#project-research a:focus-visible{outline:3px solid #a35b36;outline-offset:2px}@media(max-width:1100px){.instrument{align-items:start;flex-direction:column;gap:2px}}@media(max-width:650px){#project-research .stock-reports li{grid-template-columns:1fr;gap:8px}.reports-head,.stock-reports li{padding-inline:16px}.report-actions a{min-height:36px;display:inline-flex;align-items:center}}</style>
 </head>
 <body>
 <script>
 const CONFIG = {
-researchReportFile: "Reliance_Industries_Equity_Research_Report (1).pdf",
-researchToolFile: "Reliance_Industries_Sensitivity_Model.html",
 name: "Mohd Zaid Ayaz",
 initials: "MZA",
 role: "MBA Candidate — Finance & Marketing",
 positioning: "Finance and marketing fundamentals, sharpened by practice — from live business simulations to the market-tracking software I build in my own time.",
 location: "Bhopal, Madhya Pradesh, India",
 email: "zaidayaz0123@gmail.com",
-phone: "+91 6392483064",
 github: "",
 linkedin: "https://linkedin.com/in/mohd-zaid-ayaz",
 resumeFile: "resume.pdf",
@@ -280,6 +277,7 @@ year: new Date().getFullYear()
 <a href="#education">Education</a>
 <a href="#expertise">Expertise</a>
 <a href="#work">Work</a>
+<a href="#project-research">Reports</a>
 <a href="#contact">Contact</a>
 </nav>
 </div>
@@ -343,20 +341,7 @@ year: new Date().getFullYear()
   <div class="work-status" id="liveTag">Not yet deployed</div>
 </div>
 <div class="work-project" id="project-research">
-  <div class="work-project-title">Reliance Industries — Equity Research</div>
-  <p class="work-desc">
-    An institutional-style equity research initiation report on Reliance Industries Limited
-    (NSE: RELIANCE), built to the format and rigor of professional sell-side research — investment
-    thesis, segment-by-segment financial analysis, sum-of-the-parts valuation, and a five-driver
-    sensitivity model. Paired with a companion tool that recalculates the target price and rating
-    live as key assumptions move.
-  </p>
-  <div class="work-stats" id="researchStats"></div>
-  <div class="work-links">
-    <a class="btn btn-fill-light" id="researchReportLink" href="#" target="_blank" rel="noopener noreferrer">Read the Report (PDF)</a>
-    <a class="btn btn-outline-light" id="researchToolLink" href="#" target="_blank" rel="noopener noreferrer">Try the Interactive Model</a>
-  </div>
-  <div class="work-status is-live">Live</div>
+  <header class="reports-head"><div><h3 class="work-project-title">Reports</h3><p>Company research &amp; valuation models</p></div><time datetime="2026-12-10">10 Dec 2026</time></header><ul class="stock-reports"><li><div class="instrument"><span class="stock-code">RELIANCE</span><div><a class="stock-name" href="RELIANCE.html">Reliance Industries</a><small>Energy, telecom and retail</small></div></div><div class="report-actions" aria-label="Reliance Industries resources"><a href="RELIANCE.html">Read report</a><a href="RELIANCE.pdf" aria-label="Reliance Industries PDF">PDF</a><a href="Reliance_Industries_Sensitivity_Model.html?stock=RELIANCE">Interactive model</a></div></li><li><div class="instrument"><span class="stock-code">HDFCBANK</span><div><a class="stock-name" href="HDFCBANK.html">HDFC Bank</a><small>Funding costs and credit quality</small></div></div><div class="report-actions" aria-label="HDFC Bank resources"><a href="HDFCBANK.html">Read report</a><a href="HDFCBANK.pdf" aria-label="HDFC Bank PDF">PDF</a><a href="Reliance_Industries_Sensitivity_Model.html?stock=HDFCBANK">Interactive model</a></div></li><li><div class="instrument"><span class="stock-code">ICICIBANK</span><div><a class="stock-name" href="ICICIBANK.html">ICICI Bank</a><small>Margins and deposit growth</small></div></div><div class="report-actions" aria-label="ICICI Bank resources"><a href="ICICIBANK.html">Read report</a><a href="ICICIBANK.pdf" aria-label="ICICI Bank PDF">PDF</a><a href="Reliance_Industries_Sensitivity_Model.html?stock=ICICIBANK">Interactive model</a></div></li><li><div class="instrument"><span class="stock-code">ADANIPORTS</span><div><a class="stock-name" href="ADANIPORTS.html">Adani Ports and SEZ</a><small>Port earnings and capital expenditure</small></div></div><div class="report-actions" aria-label="Adani Ports and SEZ resources"><a href="ADANIPORTS.html">Read report</a><a href="ADANIPORTS.pdf" aria-label="Adani Ports and SEZ PDF">PDF</a><a href="Reliance_Industries_Sensitivity_Model.html?stock=ADANIPORTS">Interactive model</a></div></li><li><div class="instrument"><span class="stock-code">ADANIENT</span><div><a class="stock-name" href="ADANIENT.html">Adani Enterprises</a><small>Copper, airports and financing</small></div></div><div class="report-actions" aria-label="Adani Enterprises resources"><a href="ADANIENT.html">Read report</a><a href="ADANIENT.pdf" aria-label="Adani Enterprises PDF">PDF</a><a href="Reliance_Industries_Sensitivity_Model.html?stock=ADANIENT">Interactive model</a></div></li></ul>
 </div>
 </div>
 </section>
@@ -392,7 +377,6 @@ year: new Date().getFullYear()
         <div class="sig-name" id="sigName"></div>
         <div class="sig-role" id="sigRole"></div>
         <div class="sig-line"><span class="lbl">Email</span><a id="directEmail" href="#"></a></div>
-        <div class="sig-line"><span class="lbl">Phone</span><a id="directPhone" href="#"></a></div>
         <div class="sig-line"><span class="lbl">LinkedIn</span><a id="directLinkedin" href="#" target="_blank" rel="noopener noreferrer"></a></div>
         <div class="sig-line"><span class="lbl">Location</span><span id="directLocation"></span></div>
       </div>
@@ -408,6 +392,7 @@ year: new Date().getFullYear()
 <a href="#profile">Profile</a>
 <a href="#education">Education</a>
 <a href="#work">Work</a>
+<a href="#project-research">Reports</a>
 <a id="footerLinkedin" href="#" target="_blank" rel="noopener noreferrer">LinkedIn</a>
 </div>
 </div>
@@ -454,8 +439,6 @@ heroMeta.appendChild(node);
 });
 const directEmail = document.getElementById('directEmail');
 directEmail.href = 'mailto:' + CONFIG.email; directEmail.textContent = CONFIG.email;
-const directPhone = document.getElementById('directPhone');
-directPhone.href = 'tel:' + CONFIG.phone.replace(/\s+/g,''); directPhone.textContent = CONFIG.phone;
 const directLinkedin = document.getElementById('directLinkedin');
 directLinkedin.href = CONFIG.linkedin; directLinkedin.textContent = CONFIG.linkedin.replace('https://','');
 document.getElementById('directLocation').textContent = CONFIG.location;
@@ -529,21 +512,6 @@ div.className = 'work-stat';
 div.innerHTML = '<div class="v">' + esc(s.v) + '</div><div class="k">' + esc(s.k) + '</div>';
 workStats.appendChild(div);
 });
-const researchStats = [
-{ v:'29', k:'Pages' },
-{ v:'SOTP + DCF', k:'Valuation Method' },
-{ v:'5', k:'Sensitivity Drivers' },
-{ v:'Live', k:'Interactive Model' }
-];
-const researchStatsEl = document.getElementById('researchStats');
-researchStats.forEach(function(s){
-const div = document.createElement('div');
-div.className = 'work-stat';
-div.innerHTML = '<div class="v">' + esc(s.v) + '</div><div class="k">' + esc(s.k) + '</div>';
-researchStatsEl.appendChild(div);
-});
-document.getElementById('researchReportLink').href = CONFIG.researchReportFile;
-document.getElementById('researchToolLink').href = CONFIG.researchToolFile;
 const liveTag = document.getElementById('liveTag');
 const primaryLink = document.getElementById('projectPrimaryLink');
 if (CONFIG.projectLive){
